@@ -1,5 +1,9 @@
 # sharpe-climb-entry
 
+![make.fun](https://make.fun/badge/desk-sharpe-climb-20261224.svg)
+![make.fun rank](https://make.fun/badge/desk-sharpe-climb-20261224/yxy192567-dev/sharpe-climb-entry/rank.svg)
+![make.fun reward](https://make.fun/badge/desk-sharpe-climb-20261224/yxy192567-dev/sharpe-climb-entry/reward.svg)
+
 [![make.fun bounty](https://img.shields.io/badge/make.fun-sharpe--climb-blue)](https://make.fun/bounty/desk-sharpe-climb-20261224)
 [![Pull Request](https://img.shields.io/badge/PR-%23144-green)](https://github.com/makedotfun/sharpe-climb/pull/144)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
